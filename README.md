@@ -1,18 +1,25 @@
-# VastClip — 100% Client-Side BYOK AI Content Repurposing Studio
+# VastClip — 100% Local Browser Viral Clip Studio & 37+ AI Content Tools
 
-**VastClip** ([https://vastclip.com](https://vastclip.com)) is a local-first, Bring-Your-Own-Key (BYOK) AI content repurposing studio with powered by Google Gemini Flash.
+**VastClip** ([vastclip.com](https://vastclip.com)) is a 100% client-side, local-first AI video clipping and content repurposing studio built for YouTubers, podcasters, agencies, and solo creators who are tired of paying $29/mo for a clipper + $99/mo for repurposing tools.
 
-Built for podcasters, YouTubers, ghostwriters, and solo founders who are tired of paying $30–$99/month for thin AI wrappers.
+---
 
 ### ✨ Key Highlights
-- **100% Client-Side & Local Privacy:** Everything runs directly inside your browser. Your API key and content drafts never touch a third-party backend server.
-- **$0/mo Server Cost (BYOK):** Connects directly from your browser to Google Gemini Flash using your own API key.
-- **Content Repurposing Tools:** Turn YouTube videos, podcasts, transcripts, and articles into X threads, LinkedIn posts, newsletters, blog posts, hooks, and more.
-- **Zero-Friction Trial:** Try **3 free trial credits** directly at [vastclip.com](https://vastclip.com) with no account or signup required.
-- **One-Time Payment:** Starter ($59) & Pro Lifetime ($79) with a 14-day money-back guarantee.
+
+- **🎬 Built-in 1080p Viral Clip Studio:** Export **9:16, 4:5, 1:1, and 16:9** MP4 clips 100% locally in your browser — **0 cloud uploads, 0 watermarks, and 0 export credits**.
+- **🎯 Auto Face-Tracking & Hormozi Captions:** Smart multi-speaker framing, word-level animated karaoke captions (via Groq Whisper), custom title banners, and PNG logo overlays.
+- **⚡ 37+ AI Content Tools:** Turn 1 video, podcast, audio file, PDF, or web article into LinkedIn posts, X threads, newsletters, YouTube show notes, blog posts, hooks, and more.
+- **🔒 100% Local Privacy:** Media rendering and workspaces run directly in your browser (LocalStorage & IndexedDB).
+- **💳 Simple One-Time Pricing (No Subscriptions):**
+  - **Starter Credits ($9 one-time):** 150 AI Credits — zero API key setup, never expires.
+  - **Creator Credits ($15 one-time):** 300 AI Credits — 1080p HD, custom logo, Kanban pipeline.
+  - **Pro Lifetime ($79 one-time):** Unlimited BYOK (Gemini + Groq), 3 devices, backed by a 14-day guarantee.
+
+---
 
 ### 🔗 Official Links
-- **Official Website:** [https://vastclip.com](https://vastclip.com)
-- **Full English Walkthrough (YouTube):** [https://www.youtube.com/watch?v=SL67EBIm1gs](https://www.youtube.com/watch?v=SL67EBIm1gs)
-- **YouTube Channel:** [@vastclipstudio](https://www.youtube.com/@vastclipstudio)
-- **User Guide & Help:** [vastclip.com/guide](https://vastclip.com/guide) | [vastclip.com/help](https://vastclip.com/help)
+
+- **Official App & Free Demo:** https://vastclip.com
+- **YouTube Walkthroughs:** https://www.youtube.com/@vastclipstudio
+- **API Setup Guide & Help Center:** https://vastclip.com/guide | https://vastclip.com/help
+- **Creator Affiliate Program (40% Commission):** https://vastclip.rekomi.com/signup
