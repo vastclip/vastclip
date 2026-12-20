@@ -22,4 +22,3 @@
 - **Official App & Free Demo:** https://vastclip.com
 - **YouTube Walkthroughs:** https://www.youtube.com/@vastclipstudio
 - **API Setup Guide & Help Center:** https://vastclip.com/guide | https://vastclip.com/help
-- **Creator Affiliate Program (40% Commission):** https://vastclip.rekomi.com/signup
